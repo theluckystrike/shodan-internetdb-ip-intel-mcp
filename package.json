@@ -1,0 +1,54 @@
+{
+  "name": "shodan-internetdb-ip-intel-mcp",
+  "version": "1.0.1",
+  "description": "Zero-key Shodan InternetDB IP intelligence MCP server for open ports, CVEs, CPEs, reverse hostnames, and infrastructure tags on any public IPv4 address.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/shodan-internetdb-ip-intel-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/shodan-internetdb-ip-intel-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/shodan-internetdb-ip-intel-mcp/",
+  "bin": {
+    "shodan-internetdb-ip-intel-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "shodan",
+    "internetdb",
+    "ip-intel",
+    "cve",
+    "open-ports",
+    "threat-intelligence",
+    "appsec",
+    "cloudflare-workers"
+  ]
+}
